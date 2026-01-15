@@ -1,0 +1,17 @@
+[2026-01-15T03:34:02.880+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-15T03:34:02.901+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.check_drift manual__2026-01-15T03:33:58.665896+00:00 [queued]>
+[2026-01-15T03:34:02.905+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.check_drift manual__2026-01-15T03:33:58.665896+00:00 [queued]>
+[2026-01-15T03:34:02.906+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-15T03:34:02.914+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): check_drift> on 2026-01-15 03:33:58.665896+00:00
+[2026-01-15T03:34:02.920+0000] {standard_task_runner.py:64} INFO - Started process 621 to run task
+[2026-01-15T03:34:02.922+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'check_drift', 'manual__2026-01-15T03:33:58.665896+00:00', '--job-id', '11', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmpzwppde72']
+[2026-01-15T03:34:02.925+0000] {standard_task_runner.py:91} INFO - Job 11: Subtask check_drift
+[2026-01-15T03:34:02.976+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.check_drift manual__2026-01-15T03:33:58.665896+00:00 [running]> on host a490b860a8d5
+[2026-01-15T03:34:03.041+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='check_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-15T03:33:58.665896+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-01-15T03:33:58.665896+00:00'
+[2026-01-15T03:34:03.042+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-15T03:34:03.094+0000] {python.py:237} INFO - Done. Returned value was: {'psi_total': 1.7273103743361462, 'psi_by_feature': {'sepal_length': 1.4291328104661716, 'sepal_width': 0.16109939890236807, 'petal_length': 1.9574773044501546, 'petal_width': 3.3615319835258908}, 'threshold': 0.9, 'drift': True}
+[2026-01-15T03:34:03.094+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-15T03:34:03.110+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=check_drift, run_id=manual__2026-01-15T03:33:58.665896+00:00, execution_date=20260115T033358, start_date=20260115T033402, end_date=20260115T033403
+[2026-01-15T03:34:03.135+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-15T03:34:03.153+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-01-15T03:34:03.156+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

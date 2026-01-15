@@ -1,0 +1,22 @@
+[2026-01-14T10:45:34.807+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-14T10:45:34.871+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_bootstrap manual__2026-01-14T10:45:32.935583+00:00 [queued]>
+[2026-01-14T10:45:34.886+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_bootstrap manual__2026-01-14T10:45:32.935583+00:00 [queued]>
+[2026-01-14T10:45:34.888+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-14T10:45:34.917+0000] {taskinstance.py:2330} INFO - Executing <Task(BranchPythonOperator): branch_on_bootstrap> on 2026-01-14 10:45:32.935583+00:00
+[2026-01-14T10:45:34.935+0000] {standard_task_runner.py:64} INFO - Started process 635 to run task
+[2026-01-14T10:45:34.946+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'branch_on_bootstrap', 'manual__2026-01-14T10:45:32.935583+00:00', '--job-id', '7', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmpr48x7b8o']
+[2026-01-14T10:45:34.954+0000] {standard_task_runner.py:91} INFO - Job 7: Subtask branch_on_bootstrap
+[2026-01-14T10:45:35.128+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.branch_on_bootstrap manual__2026-01-14T10:45:32.935583+00:00 [running]> on host 93dea63d5d5b
+[2026-01-14T10:45:35.347+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='branch_on_bootstrap' AIRFLOW_CTX_EXECUTION_DATE='2026-01-14T10:45:32.935583+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-01-14T10:45:32.935583+00:00'
+[2026-01-14T10:45:35.349+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-14T10:45:35.377+0000] {baseoperator.py:400} WARNING - BranchPythonOperator.execute cannot be called outside TaskInstance!
+[2026-01-14T10:45:37.008+0000] {logging_mixin.py:188} WARNING - /opt/***/dags/drift_retrain_automl.py:47 FutureWarning: ``mlflow.tracking.client.MlflowClient.get_latest_versions`` is deprecated since 2.9.0. Model registry stages will be removed in a future major release. To learn more about the deprecation of model registry stages, see our migration guide here: https://mlflow.org/docs/2.12.2/model-registry.html#migrating-from-stages
+[2026-01-14T10:45:37.872+0000] {python.py:237} INFO - Done. Returned value was: skip_bootstrap
+[2026-01-14T10:45:37.874+0000] {branch.py:36} INFO - Branch into skip_bootstrap
+[2026-01-14T10:45:37.875+0000] {skipmixin.py:178} INFO - Following branch skip_bootstrap
+[2026-01-14T10:45:37.927+0000] {skipmixin.py:246} INFO - Skipping tasks [('bootstrap_train', -1)]
+[2026-01-14T10:45:37.987+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-14T10:45:38.041+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=branch_on_bootstrap, run_id=manual__2026-01-14T10:45:32.935583+00:00, execution_date=20260114T104532, start_date=20260114T104534, end_date=20260114T104538
+[2026-01-14T10:45:38.142+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-14T10:45:38.206+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-01-14T10:45:38.216+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

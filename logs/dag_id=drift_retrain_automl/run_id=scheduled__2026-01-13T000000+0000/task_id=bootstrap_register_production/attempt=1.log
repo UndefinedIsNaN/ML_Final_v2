@@ -1,0 +1,84 @@
+[2026-01-14T07:07:53.767+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-14T07:07:53.834+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.bootstrap_register_production scheduled__2026-01-13T00:00:00+00:00 [queued]>
+[2026-01-14T07:07:53.851+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.bootstrap_register_production scheduled__2026-01-13T00:00:00+00:00 [queued]>
+[2026-01-14T07:07:53.853+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-14T07:07:53.879+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): bootstrap_register_production> on 2026-01-13 00:00:00+00:00
+[2026-01-14T07:07:53.897+0000] {standard_task_runner.py:64} INFO - Started process 519 to run task
+[2026-01-14T07:07:53.906+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'bootstrap_register_production', 'scheduled__2026-01-13T00:00:00+00:00', '--job-id', '4', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmpzgwrh_5t']
+[2026-01-14T07:07:53.913+0000] {standard_task_runner.py:91} INFO - Job 4: Subtask bootstrap_register_production
+[2026-01-14T07:07:54.081+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.bootstrap_register_production scheduled__2026-01-13T00:00:00+00:00 [running]> on host 0e476a75f8f8
+[2026-01-14T07:07:54.273+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='bootstrap_register_production' AIRFLOW_CTX_EXECUTION_DATE='2026-01-13T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-13T00:00:00+00:00'
+[2026-01-14T07:07:54.276+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-14T07:07:56.853+0000] {logging_mixin.py:188} WARNING - Successfully registered model 'iris_binary_model'.
+[2026-01-14T07:07:56.923+0000] {logging_mixin.py:188} WARNING - 2026/01/14 07:07:56 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: iris_binary_model, version 1
+[2026-01-14T07:07:56.924+0000] {logging_mixin.py:188} WARNING - Created version '1' of model 'iris_binary_model'.
+[2026-01-14T07:07:56.959+0000] {logging_mixin.py:188} WARNING - /opt/***/src/register_mlflow.py:22 FutureWarning: ``mlflow.tracking.client.MlflowClient.transition_model_version_stage`` is deprecated since 2.9.0. Model registry stages will be removed in a future major release. To learn more about the deprecation of model registry stages, see our migration guide here: https://mlflow.org/docs/2.12.2/model-registry.html#migrating-from-stages
+[2026-01-14T07:07:56.992+0000] {python.py:237} INFO - Done. Returned value was: {'model_name': 'iris_binary_model', 'version': '1', 'stage': 'Production'}
+[2026-01-14T07:07:56.993+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-14T07:07:57.051+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=bootstrap_register_production, run_id=scheduled__2026-01-13T00:00:00+00:00, execution_date=20260113T000000, start_date=20260114T070753, end_date=20260114T070757
+[2026-01-14T07:07:57.180+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-14T07:07:57.233+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-01-14T07:07:57.238+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-01-14T10:43:44.235+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-14T10:43:44.301+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.bootstrap_register_production scheduled__2026-01-13T00:00:00+00:00 [queued]>
+[2026-01-14T10:43:44.317+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.bootstrap_register_production scheduled__2026-01-13T00:00:00+00:00 [queued]>
+[2026-01-14T10:43:44.318+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-14T10:43:44.343+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): bootstrap_register_production> on 2026-01-13 00:00:00+00:00
+[2026-01-14T10:43:44.360+0000] {standard_task_runner.py:64} INFO - Started process 597 to run task
+[2026-01-14T10:43:44.367+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'bootstrap_register_production', 'scheduled__2026-01-13T00:00:00+00:00', '--job-id', '4', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmpe8hrmy2u']
+[2026-01-14T10:43:44.373+0000] {standard_task_runner.py:91} INFO - Job 4: Subtask bootstrap_register_production
+[2026-01-14T10:43:44.519+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.bootstrap_register_production scheduled__2026-01-13T00:00:00+00:00 [running]> on host 93dea63d5d5b
+[2026-01-14T10:43:44.772+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='bootstrap_register_production' AIRFLOW_CTX_EXECUTION_DATE='2026-01-13T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-13T00:00:00+00:00'
+[2026-01-14T10:43:44.774+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-14T10:43:47.495+0000] {logging_mixin.py:188} WARNING - Successfully registered model 'iris_binary_model'.
+[2026-01-14T10:43:47.571+0000] {logging_mixin.py:188} WARNING - 2026/01/14 10:43:47 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: iris_binary_model, version 1
+[2026-01-14T10:43:47.572+0000] {logging_mixin.py:188} WARNING - Created version '1' of model 'iris_binary_model'.
+[2026-01-14T10:43:47.614+0000] {logging_mixin.py:188} WARNING - /opt/***/src/register_mlflow.py:22 FutureWarning: ``mlflow.tracking.client.MlflowClient.transition_model_version_stage`` is deprecated since 2.9.0. Model registry stages will be removed in a future major release. To learn more about the deprecation of model registry stages, see our migration guide here: https://mlflow.org/docs/2.12.2/model-registry.html#migrating-from-stages
+[2026-01-14T10:43:47.662+0000] {python.py:237} INFO - Done. Returned value was: {'model_name': 'iris_binary_model', 'version': '1', 'stage': 'Production'}
+[2026-01-14T10:43:47.663+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-14T10:43:47.744+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=bootstrap_register_production, run_id=scheduled__2026-01-13T00:00:00+00:00, execution_date=20260113T000000, start_date=20260114T104344, end_date=20260114T104347
+[2026-01-14T10:43:47.883+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-14T10:43:47.966+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-01-14T10:43:47.971+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-01-14T12:04:45.055+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-14T12:04:45.115+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.bootstrap_register_production scheduled__2026-01-13T00:00:00+00:00 [queued]>
+[2026-01-14T12:04:45.133+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.bootstrap_register_production scheduled__2026-01-13T00:00:00+00:00 [queued]>
+[2026-01-14T12:04:45.134+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-14T12:04:45.162+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): bootstrap_register_production> on 2026-01-13 00:00:00+00:00
+[2026-01-14T12:04:45.179+0000] {standard_task_runner.py:64} INFO - Started process 531 to run task
+[2026-01-14T12:04:45.187+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'bootstrap_register_production', 'scheduled__2026-01-13T00:00:00+00:00', '--job-id', '4', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmpfp4se_1a']
+[2026-01-14T12:04:45.193+0000] {standard_task_runner.py:91} INFO - Job 4: Subtask bootstrap_register_production
+[2026-01-14T12:04:45.359+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.bootstrap_register_production scheduled__2026-01-13T00:00:00+00:00 [running]> on host 5acfc64bc781
+[2026-01-14T12:04:45.556+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='bootstrap_register_production' AIRFLOW_CTX_EXECUTION_DATE='2026-01-13T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-13T00:00:00+00:00'
+[2026-01-14T12:04:45.558+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-14T12:04:48.057+0000] {logging_mixin.py:188} WARNING - Successfully registered model 'iris_binary_model'.
+[2026-01-14T12:04:48.118+0000] {logging_mixin.py:188} WARNING - 2026/01/14 12:04:48 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: iris_binary_model, version 1
+[2026-01-14T12:04:48.119+0000] {logging_mixin.py:188} WARNING - Created version '1' of model 'iris_binary_model'.
+[2026-01-14T12:04:48.156+0000] {logging_mixin.py:188} WARNING - /opt/***/src/register_mlflow.py:22 FutureWarning: ``mlflow.tracking.client.MlflowClient.transition_model_version_stage`` is deprecated since 2.9.0. Model registry stages will be removed in a future major release. To learn more about the deprecation of model registry stages, see our migration guide here: https://mlflow.org/docs/2.12.2/model-registry.html#migrating-from-stages
+[2026-01-14T12:04:48.192+0000] {python.py:237} INFO - Done. Returned value was: {'model_name': 'iris_binary_model', 'version': '1', 'stage': 'Production'}
+[2026-01-14T12:04:48.193+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-14T12:04:48.259+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=bootstrap_register_production, run_id=scheduled__2026-01-13T00:00:00+00:00, execution_date=20260113T000000, start_date=20260114T120445, end_date=20260114T120448
+[2026-01-14T12:04:48.381+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-14T12:04:48.446+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-01-14T12:04:48.452+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-01-14T12:13:36.479+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-14T12:13:36.552+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.bootstrap_register_production scheduled__2026-01-13T00:00:00+00:00 [queued]>
+[2026-01-14T12:13:36.567+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.bootstrap_register_production scheduled__2026-01-13T00:00:00+00:00 [queued]>
+[2026-01-14T12:13:36.568+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-14T12:13:36.593+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): bootstrap_register_production> on 2026-01-13 00:00:00+00:00
+[2026-01-14T12:13:36.610+0000] {standard_task_runner.py:64} INFO - Started process 543 to run task
+[2026-01-14T12:13:36.621+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'bootstrap_register_production', 'scheduled__2026-01-13T00:00:00+00:00', '--job-id', '4', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmp00q5po80']
+[2026-01-14T12:13:36.629+0000] {standard_task_runner.py:91} INFO - Job 4: Subtask bootstrap_register_production
+[2026-01-14T12:13:36.810+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.bootstrap_register_production scheduled__2026-01-13T00:00:00+00:00 [running]> on host 0d9915eaef78
+[2026-01-14T12:13:37.005+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='bootstrap_register_production' AIRFLOW_CTX_EXECUTION_DATE='2026-01-13T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-13T00:00:00+00:00'
+[2026-01-14T12:13:37.008+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-14T12:13:39.635+0000] {logging_mixin.py:188} WARNING - Successfully registered model 'iris_binary_model'.
+[2026-01-14T12:13:39.762+0000] {logging_mixin.py:188} WARNING - 2026/01/14 12:13:39 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: iris_binary_model, version 1
+[2026-01-14T12:13:39.763+0000] {logging_mixin.py:188} WARNING - Created version '1' of model 'iris_binary_model'.
+[2026-01-14T12:13:39.799+0000] {logging_mixin.py:188} WARNING - /opt/***/src/register_mlflow.py:22 FutureWarning: ``mlflow.tracking.client.MlflowClient.transition_model_version_stage`` is deprecated since 2.9.0. Model registry stages will be removed in a future major release. To learn more about the deprecation of model registry stages, see our migration guide here: https://mlflow.org/docs/2.12.2/model-registry.html#migrating-from-stages
+[2026-01-14T12:13:39.839+0000] {python.py:237} INFO - Done. Returned value was: {'model_name': 'iris_binary_model', 'version': '1', 'stage': 'Production'}
+[2026-01-14T12:13:39.840+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-14T12:13:39.901+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=bootstrap_register_production, run_id=scheduled__2026-01-13T00:00:00+00:00, execution_date=20260113T000000, start_date=20260114T121336, end_date=20260114T121339
+[2026-01-14T12:13:40.014+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-14T12:13:40.071+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-01-14T12:13:40.076+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

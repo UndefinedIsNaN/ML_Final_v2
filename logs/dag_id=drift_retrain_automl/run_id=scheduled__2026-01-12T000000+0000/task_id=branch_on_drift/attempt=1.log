@@ -1,0 +1,398 @@
+[2026-01-13T05:16:24.281+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-13T05:16:24.345+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T05:16:24.361+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T05:16:24.362+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-13T05:16:24.391+0000] {taskinstance.py:2330} INFO - Executing <Task(BranchPythonOperator): branch_on_drift> on 2026-01-12 00:00:00+00:00
+[2026-01-13T05:16:24.408+0000] {standard_task_runner.py:64} INFO - Started process 234 to run task
+[2026-01-13T05:16:24.417+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'branch_on_drift', 'scheduled__2026-01-12T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmpr2033jse']
+[2026-01-13T05:16:24.425+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask branch_on_drift
+[2026-01-13T05:16:24.593+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [running]> on host a64bd12f4fe6
+[2026-01-13T05:16:24.789+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='branch_on_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-12T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-12T00:00:00+00:00'
+[2026-01-13T05:16:24.792+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-13T05:16:24.818+0000] {baseoperator.py:400} WARNING - BranchPythonOperator.execute cannot be called outside TaskInstance!
+[2026-01-13T05:16:24.849+0000] {python.py:237} INFO - Done. Returned value was: retrain_automl
+[2026-01-13T05:16:24.850+0000] {branch.py:36} INFO - Branch into retrain_automl
+[2026-01-13T05:16:24.851+0000] {skipmixin.py:178} INFO - Following branch retrain_automl
+[2026-01-13T05:16:24.901+0000] {skipmixin.py:246} INFO - Skipping tasks [('no_retrain', -1)]
+[2026-01-13T05:16:24.963+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-13T05:16:25.015+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=branch_on_drift, run_id=scheduled__2026-01-12T00:00:00+00:00, execution_date=20260112T000000, start_date=20260113T051624, end_date=20260113T051625
+[2026-01-13T05:16:25.075+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-13T05:16:25.139+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-01-13T05:16:25.144+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-01-13T05:51:46.815+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-13T05:51:46.885+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T05:51:46.900+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T05:51:46.901+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-13T05:51:46.935+0000] {taskinstance.py:2330} INFO - Executing <Task(BranchPythonOperator): branch_on_drift> on 2026-01-12 00:00:00+00:00
+[2026-01-13T05:51:46.953+0000] {standard_task_runner.py:64} INFO - Started process 269 to run task
+[2026-01-13T05:51:46.962+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'branch_on_drift', 'scheduled__2026-01-12T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmpg25ttv1a']
+[2026-01-13T05:51:46.975+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask branch_on_drift
+[2026-01-13T05:51:47.153+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [running]> on host 9d36c799416f
+[2026-01-13T05:51:47.405+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='branch_on_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-12T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-12T00:00:00+00:00'
+[2026-01-13T05:51:47.413+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-13T05:51:47.436+0000] {baseoperator.py:400} WARNING - BranchPythonOperator.execute cannot be called outside TaskInstance!
+[2026-01-13T05:51:47.465+0000] {python.py:237} INFO - Done. Returned value was: retrain_automl
+[2026-01-13T05:51:47.467+0000] {branch.py:36} INFO - Branch into retrain_automl
+[2026-01-13T05:51:47.467+0000] {skipmixin.py:178} INFO - Following branch retrain_automl
+[2026-01-13T05:51:47.519+0000] {skipmixin.py:246} INFO - Skipping tasks [('no_retrain', -1)]
+[2026-01-13T05:51:47.589+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-13T05:51:47.640+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=branch_on_drift, run_id=scheduled__2026-01-12T00:00:00+00:00, execution_date=20260112T000000, start_date=20260113T055146, end_date=20260113T055147
+[2026-01-13T05:51:47.701+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-13T05:51:47.762+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-01-13T05:51:47.788+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-01-13T06:32:27.775+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-13T06:32:27.833+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T06:32:27.848+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T06:32:27.850+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-13T06:32:27.873+0000] {taskinstance.py:2330} INFO - Executing <Task(BranchPythonOperator): branch_on_drift> on 2026-01-12 00:00:00+00:00
+[2026-01-13T06:32:27.889+0000] {standard_task_runner.py:64} INFO - Started process 269 to run task
+[2026-01-13T06:32:27.899+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'branch_on_drift', 'scheduled__2026-01-12T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmpd45b8498']
+[2026-01-13T06:32:27.906+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask branch_on_drift
+[2026-01-13T06:32:28.079+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [running]> on host 872c1f36d87e
+[2026-01-13T06:32:28.269+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='branch_on_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-12T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-12T00:00:00+00:00'
+[2026-01-13T06:32:28.271+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-13T06:32:28.295+0000] {baseoperator.py:400} WARNING - BranchPythonOperator.execute cannot be called outside TaskInstance!
+[2026-01-13T06:32:28.322+0000] {python.py:237} INFO - Done. Returned value was: retrain_automl
+[2026-01-13T06:32:28.323+0000] {branch.py:36} INFO - Branch into retrain_automl
+[2026-01-13T06:32:28.324+0000] {skipmixin.py:178} INFO - Following branch retrain_automl
+[2026-01-13T06:32:28.371+0000] {skipmixin.py:246} INFO - Skipping tasks [('no_retrain', -1)]
+[2026-01-13T06:32:28.432+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-13T06:32:28.482+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=branch_on_drift, run_id=scheduled__2026-01-12T00:00:00+00:00, execution_date=20260112T000000, start_date=20260113T063227, end_date=20260113T063228
+[2026-01-13T06:32:28.554+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-13T06:32:28.615+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-01-13T06:32:28.619+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-01-13T06:40:32.062+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-13T06:40:32.133+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T06:40:32.151+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T06:40:32.152+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-13T06:40:32.179+0000] {taskinstance.py:2330} INFO - Executing <Task(BranchPythonOperator): branch_on_drift> on 2026-01-12 00:00:00+00:00
+[2026-01-13T06:40:32.197+0000] {standard_task_runner.py:64} INFO - Started process 247 to run task
+[2026-01-13T06:40:32.208+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'branch_on_drift', 'scheduled__2026-01-12T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmpu3zf06s_']
+[2026-01-13T06:40:32.217+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask branch_on_drift
+[2026-01-13T06:40:32.410+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [running]> on host e3b2ddad1da9
+[2026-01-13T06:40:32.604+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='branch_on_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-12T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-12T00:00:00+00:00'
+[2026-01-13T06:40:32.611+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-13T06:40:32.636+0000] {baseoperator.py:400} WARNING - BranchPythonOperator.execute cannot be called outside TaskInstance!
+[2026-01-13T06:40:32.667+0000] {python.py:237} INFO - Done. Returned value was: retrain_automl
+[2026-01-13T06:40:32.668+0000] {branch.py:36} INFO - Branch into retrain_automl
+[2026-01-13T06:40:32.669+0000] {skipmixin.py:178} INFO - Following branch retrain_automl
+[2026-01-13T06:40:32.719+0000] {skipmixin.py:246} INFO - Skipping tasks [('no_retrain', -1)]
+[2026-01-13T06:40:32.779+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-13T06:40:32.831+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=branch_on_drift, run_id=scheduled__2026-01-12T00:00:00+00:00, execution_date=20260112T000000, start_date=20260113T064032, end_date=20260113T064032
+[2026-01-13T06:40:32.903+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-13T06:40:32.928+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-01-13T07:06:59.988+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-13T07:07:00.069+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T07:07:00.084+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T07:07:00.085+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-13T07:07:00.113+0000] {taskinstance.py:2330} INFO - Executing <Task(BranchPythonOperator): branch_on_drift> on 2026-01-12 00:00:00+00:00
+[2026-01-13T07:07:00.131+0000] {standard_task_runner.py:64} INFO - Started process 251 to run task
+[2026-01-13T07:07:00.139+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'branch_on_drift', 'scheduled__2026-01-12T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmpkpajko4d']
+[2026-01-13T07:07:00.147+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask branch_on_drift
+[2026-01-13T07:07:00.313+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [running]> on host 5645199d8d9b
+[2026-01-13T07:07:00.509+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='branch_on_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-12T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-12T00:00:00+00:00'
+[2026-01-13T07:07:00.511+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-13T07:07:00.536+0000] {baseoperator.py:400} WARNING - BranchPythonOperator.execute cannot be called outside TaskInstance!
+[2026-01-13T07:07:00.564+0000] {python.py:237} INFO - Done. Returned value was: retrain_automl
+[2026-01-13T07:07:00.565+0000] {branch.py:36} INFO - Branch into retrain_automl
+[2026-01-13T07:07:00.566+0000] {skipmixin.py:178} INFO - Following branch retrain_automl
+[2026-01-13T07:07:00.619+0000] {skipmixin.py:246} INFO - Skipping tasks [('no_retrain', -1)]
+[2026-01-13T07:07:00.677+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-13T07:07:00.729+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=branch_on_drift, run_id=scheduled__2026-01-12T00:00:00+00:00, execution_date=20260112T000000, start_date=20260113T070700, end_date=20260113T070700
+[2026-01-13T07:07:00.796+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-13T07:07:00.855+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-01-13T07:07:00.863+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-01-13T07:26:35.719+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-13T07:26:35.793+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T07:26:35.816+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T07:26:35.817+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-13T07:26:35.843+0000] {taskinstance.py:2330} INFO - Executing <Task(BranchPythonOperator): branch_on_drift> on 2026-01-12 00:00:00+00:00
+[2026-01-13T07:26:35.862+0000] {standard_task_runner.py:64} INFO - Started process 191 to run task
+[2026-01-13T07:26:35.869+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'branch_on_drift', 'scheduled__2026-01-12T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmpnyrzeei5']
+[2026-01-13T07:26:35.879+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask branch_on_drift
+[2026-01-13T07:26:36.120+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [running]> on host e3bfb99e28fd
+[2026-01-13T07:26:36.397+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='branch_on_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-12T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-12T00:00:00+00:00'
+[2026-01-13T07:26:36.399+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-13T07:26:36.426+0000] {baseoperator.py:400} WARNING - BranchPythonOperator.execute cannot be called outside TaskInstance!
+[2026-01-13T07:26:36.463+0000] {python.py:237} INFO - Done. Returned value was: retrain_automl
+[2026-01-13T07:26:36.464+0000] {branch.py:36} INFO - Branch into retrain_automl
+[2026-01-13T07:26:36.465+0000] {skipmixin.py:178} INFO - Following branch retrain_automl
+[2026-01-13T07:26:36.514+0000] {skipmixin.py:246} INFO - Skipping tasks [('no_retrain', -1)]
+[2026-01-13T07:26:36.571+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-13T07:26:36.621+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=branch_on_drift, run_id=scheduled__2026-01-12T00:00:00+00:00, execution_date=20260112T000000, start_date=20260113T072635, end_date=20260113T072636
+[2026-01-13T07:26:36.687+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-13T07:26:36.774+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-01-13T07:26:36.778+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-01-13T07:46:44.887+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-13T07:46:44.966+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T07:46:44.989+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T07:46:44.991+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-13T07:46:45.026+0000] {taskinstance.py:2330} INFO - Executing <Task(BranchPythonOperator): branch_on_drift> on 2026-01-12 00:00:00+00:00
+[2026-01-13T07:46:45.051+0000] {standard_task_runner.py:64} INFO - Started process 191 to run task
+[2026-01-13T07:46:45.065+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'branch_on_drift', 'scheduled__2026-01-12T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmprx9g98mi']
+[2026-01-13T07:46:45.077+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask branch_on_drift
+[2026-01-13T07:46:45.297+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [running]> on host 0f5802825f22
+[2026-01-13T07:46:45.495+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='branch_on_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-12T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-12T00:00:00+00:00'
+[2026-01-13T07:46:45.497+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-13T07:46:45.522+0000] {baseoperator.py:400} WARNING - BranchPythonOperator.execute cannot be called outside TaskInstance!
+[2026-01-13T07:46:45.553+0000] {python.py:237} INFO - Done. Returned value was: retrain_automl
+[2026-01-13T07:46:45.554+0000] {branch.py:36} INFO - Branch into retrain_automl
+[2026-01-13T07:46:45.555+0000] {skipmixin.py:178} INFO - Following branch retrain_automl
+[2026-01-13T07:46:45.606+0000] {skipmixin.py:246} INFO - Skipping tasks [('no_retrain', -1)]
+[2026-01-13T07:46:45.666+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-13T07:46:45.721+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=branch_on_drift, run_id=scheduled__2026-01-12T00:00:00+00:00, execution_date=20260112T000000, start_date=20260113T074644, end_date=20260113T074645
+[2026-01-13T07:46:45.802+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-13T07:46:45.876+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-01-13T07:46:45.881+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-01-13T07:58:55.640+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-13T07:58:55.748+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T07:58:55.766+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T07:58:55.767+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-13T07:58:55.790+0000] {taskinstance.py:2330} INFO - Executing <Task(BranchPythonOperator): branch_on_drift> on 2026-01-12 00:00:00+00:00
+[2026-01-13T07:58:55.809+0000] {standard_task_runner.py:64} INFO - Started process 191 to run task
+[2026-01-13T07:58:55.881+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'branch_on_drift', 'scheduled__2026-01-12T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmpiipdjjlm']
+[2026-01-13T07:58:55.917+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask branch_on_drift
+[2026-01-13T07:58:56.291+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [running]> on host e85d443c9a35
+[2026-01-13T07:58:56.687+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='branch_on_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-12T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-12T00:00:00+00:00'
+[2026-01-13T07:58:56.691+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-13T07:58:56.759+0000] {baseoperator.py:400} WARNING - BranchPythonOperator.execute cannot be called outside TaskInstance!
+[2026-01-13T07:58:56.815+0000] {python.py:237} INFO - Done. Returned value was: retrain_automl
+[2026-01-13T07:58:56.816+0000] {branch.py:36} INFO - Branch into retrain_automl
+[2026-01-13T07:58:56.817+0000] {skipmixin.py:178} INFO - Following branch retrain_automl
+[2026-01-13T07:58:56.947+0000] {skipmixin.py:246} INFO - Skipping tasks [('no_retrain', -1)]
+[2026-01-13T07:58:57.034+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-13T07:58:57.139+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=branch_on_drift, run_id=scheduled__2026-01-12T00:00:00+00:00, execution_date=20260112T000000, start_date=20260113T075855, end_date=20260113T075857
+[2026-01-13T07:58:57.209+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-13T07:58:57.281+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-01-13T07:58:57.286+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-01-13T08:22:13.164+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-13T08:22:13.223+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T08:22:13.239+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T08:22:13.240+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-13T08:22:13.262+0000] {taskinstance.py:2330} INFO - Executing <Task(BranchPythonOperator): branch_on_drift> on 2026-01-12 00:00:00+00:00
+[2026-01-13T08:22:13.278+0000] {standard_task_runner.py:64} INFO - Started process 191 to run task
+[2026-01-13T08:22:13.287+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'branch_on_drift', 'scheduled__2026-01-12T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmpi4ildxla']
+[2026-01-13T08:22:13.295+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask branch_on_drift
+[2026-01-13T08:22:13.467+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [running]> on host 3c9af5a3e8a4
+[2026-01-13T08:22:13.672+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='branch_on_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-12T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-12T00:00:00+00:00'
+[2026-01-13T08:22:13.674+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-13T08:22:13.695+0000] {baseoperator.py:400} WARNING - BranchPythonOperator.execute cannot be called outside TaskInstance!
+[2026-01-13T08:22:13.726+0000] {python.py:237} INFO - Done. Returned value was: retrain_automl
+[2026-01-13T08:22:13.728+0000] {branch.py:36} INFO - Branch into retrain_automl
+[2026-01-13T08:22:13.729+0000] {skipmixin.py:178} INFO - Following branch retrain_automl
+[2026-01-13T08:22:13.784+0000] {skipmixin.py:246} INFO - Skipping tasks [('no_retrain', -1)]
+[2026-01-13T08:22:13.849+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-13T08:22:13.912+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=branch_on_drift, run_id=scheduled__2026-01-12T00:00:00+00:00, execution_date=20260112T000000, start_date=20260113T082213, end_date=20260113T082213
+[2026-01-13T08:22:13.984+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-13T08:22:14.050+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-01-13T08:22:14.056+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-01-13T08:32:27.930+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-13T08:32:27.996+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T08:32:28.013+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T08:32:28.014+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-13T08:32:28.038+0000] {taskinstance.py:2330} INFO - Executing <Task(BranchPythonOperator): branch_on_drift> on 2026-01-12 00:00:00+00:00
+[2026-01-13T08:32:28.055+0000] {standard_task_runner.py:64} INFO - Started process 187 to run task
+[2026-01-13T08:32:28.064+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'branch_on_drift', 'scheduled__2026-01-12T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmpj9p_wof1']
+[2026-01-13T08:32:28.072+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask branch_on_drift
+[2026-01-13T08:32:28.250+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [running]> on host 3a924397ab6e
+[2026-01-13T08:32:28.440+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='branch_on_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-12T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-12T00:00:00+00:00'
+[2026-01-13T08:32:28.443+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-13T08:32:28.491+0000] {baseoperator.py:400} WARNING - BranchPythonOperator.execute cannot be called outside TaskInstance!
+[2026-01-13T08:32:28.522+0000] {python.py:237} INFO - Done. Returned value was: retrain_automl
+[2026-01-13T08:32:28.524+0000] {branch.py:36} INFO - Branch into retrain_automl
+[2026-01-13T08:32:28.525+0000] {skipmixin.py:178} INFO - Following branch retrain_automl
+[2026-01-13T08:32:28.577+0000] {skipmixin.py:246} INFO - Skipping tasks [('no_retrain', -1)]
+[2026-01-13T08:32:28.638+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-13T08:32:28.689+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=branch_on_drift, run_id=scheduled__2026-01-12T00:00:00+00:00, execution_date=20260112T000000, start_date=20260113T083227, end_date=20260113T083228
+[2026-01-13T08:32:28.761+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-13T08:32:28.829+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-01-13T08:32:28.834+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-01-13T11:19:51.764+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-13T11:19:51.826+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T11:19:51.842+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T11:19:51.843+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-13T11:19:51.866+0000] {taskinstance.py:2330} INFO - Executing <Task(BranchPythonOperator): branch_on_drift> on 2026-01-12 00:00:00+00:00
+[2026-01-13T11:19:51.881+0000] {standard_task_runner.py:64} INFO - Started process 203 to run task
+[2026-01-13T11:19:51.890+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'branch_on_drift', 'scheduled__2026-01-12T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmp9o05htm8']
+[2026-01-13T11:19:51.897+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask branch_on_drift
+[2026-01-13T11:19:52.064+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [running]> on host c69a692ff67f
+[2026-01-13T11:19:52.250+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='branch_on_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-12T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-12T00:00:00+00:00'
+[2026-01-13T11:19:52.252+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-13T11:19:52.274+0000] {baseoperator.py:400} WARNING - BranchPythonOperator.execute cannot be called outside TaskInstance!
+[2026-01-13T11:19:52.306+0000] {python.py:237} INFO - Done. Returned value was: retrain_automl
+[2026-01-13T11:19:52.308+0000] {branch.py:36} INFO - Branch into retrain_automl
+[2026-01-13T11:19:52.308+0000] {skipmixin.py:178} INFO - Following branch retrain_automl
+[2026-01-13T11:19:52.357+0000] {skipmixin.py:246} INFO - Skipping tasks [('no_retrain', -1)]
+[2026-01-13T11:19:52.415+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-13T11:19:52.467+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=branch_on_drift, run_id=scheduled__2026-01-12T00:00:00+00:00, execution_date=20260112T000000, start_date=20260113T111951, end_date=20260113T111952
+[2026-01-13T11:19:52.546+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-13T11:19:52.612+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-01-13T11:19:52.617+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-01-13T12:00:14.326+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-13T12:00:14.391+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T12:00:14.405+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T12:00:14.406+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-13T12:00:14.430+0000] {taskinstance.py:2330} INFO - Executing <Task(BranchPythonOperator): branch_on_drift> on 2026-01-12 00:00:00+00:00
+[2026-01-13T12:00:14.448+0000] {standard_task_runner.py:64} INFO - Started process 197 to run task
+[2026-01-13T12:00:14.457+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'branch_on_drift', 'scheduled__2026-01-12T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmpabmij0xh']
+[2026-01-13T12:00:14.464+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask branch_on_drift
+[2026-01-13T12:00:14.629+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [running]> on host 3352e8fa2c6d
+[2026-01-13T12:00:14.820+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='branch_on_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-12T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-12T00:00:00+00:00'
+[2026-01-13T12:00:14.823+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-13T12:00:14.848+0000] {baseoperator.py:400} WARNING - BranchPythonOperator.execute cannot be called outside TaskInstance!
+[2026-01-13T12:00:14.878+0000] {python.py:237} INFO - Done. Returned value was: retrain_automl
+[2026-01-13T12:00:14.879+0000] {branch.py:36} INFO - Branch into retrain_automl
+[2026-01-13T12:00:14.880+0000] {skipmixin.py:178} INFO - Following branch retrain_automl
+[2026-01-13T12:00:14.928+0000] {skipmixin.py:246} INFO - Skipping tasks [('no_retrain', -1)]
+[2026-01-13T12:00:14.994+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-13T12:00:15.045+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=branch_on_drift, run_id=scheduled__2026-01-12T00:00:00+00:00, execution_date=20260112T000000, start_date=20260113T120014, end_date=20260113T120015
+[2026-01-13T12:00:15.114+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-13T12:00:15.180+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-01-13T12:00:15.186+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-01-13T14:44:58.084+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-13T14:44:58.103+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T14:44:58.108+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T14:44:58.108+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-13T14:44:58.115+0000] {taskinstance.py:2330} INFO - Executing <Task(BranchPythonOperator): branch_on_drift> on 2026-01-12 00:00:00+00:00
+[2026-01-13T14:44:58.121+0000] {standard_task_runner.py:64} INFO - Started process 251 to run task
+[2026-01-13T14:44:58.124+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'branch_on_drift', 'scheduled__2026-01-12T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmpsblvn9mm']
+[2026-01-13T14:44:58.126+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask branch_on_drift
+[2026-01-13T14:44:58.175+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [running]> on host 7fe1e8386e85
+[2026-01-13T14:44:58.241+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='branch_on_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-12T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-12T00:00:00+00:00'
+[2026-01-13T14:44:58.243+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-13T14:44:58.251+0000] {baseoperator.py:400} WARNING - BranchPythonOperator.execute cannot be called outside TaskInstance!
+[2026-01-13T14:44:58.259+0000] {python.py:237} INFO - Done. Returned value was: retrain_automl
+[2026-01-13T14:44:58.260+0000] {branch.py:36} INFO - Branch into retrain_automl
+[2026-01-13T14:44:58.260+0000] {skipmixin.py:178} INFO - Following branch retrain_automl
+[2026-01-13T14:44:58.275+0000] {skipmixin.py:246} INFO - Skipping tasks [('no_retrain', -1)]
+[2026-01-13T14:44:58.295+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-13T14:44:58.311+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=branch_on_drift, run_id=scheduled__2026-01-12T00:00:00+00:00, execution_date=20260112T000000, start_date=20260113T144458, end_date=20260113T144458
+[2026-01-13T14:44:58.337+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-13T14:44:58.357+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-01-13T14:44:58.361+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-01-13T15:03:25.569+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-13T15:03:25.588+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T15:03:25.593+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T15:03:25.593+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-13T15:03:25.601+0000] {taskinstance.py:2330} INFO - Executing <Task(BranchPythonOperator): branch_on_drift> on 2026-01-12 00:00:00+00:00
+[2026-01-13T15:03:25.607+0000] {standard_task_runner.py:64} INFO - Started process 221 to run task
+[2026-01-13T15:03:25.609+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'branch_on_drift', 'scheduled__2026-01-12T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmpf85yig5r']
+[2026-01-13T15:03:25.611+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask branch_on_drift
+[2026-01-13T15:03:25.672+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [running]> on host cca65a5086b7
+[2026-01-13T15:03:25.734+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='branch_on_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-12T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-12T00:00:00+00:00'
+[2026-01-13T15:03:25.735+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-13T15:03:25.743+0000] {baseoperator.py:400} WARNING - BranchPythonOperator.execute cannot be called outside TaskInstance!
+[2026-01-13T15:03:25.753+0000] {python.py:237} INFO - Done. Returned value was: retrain_automl
+[2026-01-13T15:03:25.755+0000] {branch.py:36} INFO - Branch into retrain_automl
+[2026-01-13T15:03:25.755+0000] {skipmixin.py:178} INFO - Following branch retrain_automl
+[2026-01-13T15:03:25.771+0000] {skipmixin.py:246} INFO - Skipping tasks [('no_retrain', -1)]
+[2026-01-13T15:03:25.791+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-13T15:03:25.810+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=branch_on_drift, run_id=scheduled__2026-01-12T00:00:00+00:00, execution_date=20260112T000000, start_date=20260113T150325, end_date=20260113T150325
+[2026-01-13T15:03:25.864+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-13T15:03:25.888+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-01-13T15:03:25.891+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-01-13T15:25:12.115+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-13T15:25:12.135+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T15:25:12.140+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T15:25:12.140+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-13T15:25:12.149+0000] {taskinstance.py:2330} INFO - Executing <Task(BranchPythonOperator): branch_on_drift> on 2026-01-12 00:00:00+00:00
+[2026-01-13T15:25:12.154+0000] {standard_task_runner.py:64} INFO - Started process 217 to run task
+[2026-01-13T15:25:12.157+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'branch_on_drift', 'scheduled__2026-01-12T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmpxezvpnz0']
+[2026-01-13T15:25:12.158+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask branch_on_drift
+[2026-01-13T15:25:12.213+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [running]> on host 0d958250a262
+[2026-01-13T15:25:12.273+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='branch_on_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-12T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-12T00:00:00+00:00'
+[2026-01-13T15:25:12.274+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-13T15:25:12.281+0000] {baseoperator.py:400} WARNING - BranchPythonOperator.execute cannot be called outside TaskInstance!
+[2026-01-13T15:25:12.290+0000] {python.py:237} INFO - Done. Returned value was: retrain_automl
+[2026-01-13T15:25:12.290+0000] {branch.py:36} INFO - Branch into retrain_automl
+[2026-01-13T15:25:12.291+0000] {skipmixin.py:178} INFO - Following branch retrain_automl
+[2026-01-13T15:25:12.305+0000] {skipmixin.py:246} INFO - Skipping tasks [('no_retrain', -1)]
+[2026-01-13T15:25:12.324+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-13T15:25:12.340+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=branch_on_drift, run_id=scheduled__2026-01-12T00:00:00+00:00, execution_date=20260112T000000, start_date=20260113T152512, end_date=20260113T152512
+[2026-01-13T15:25:12.369+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-13T15:25:12.391+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-01-13T15:25:12.392+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-01-13T15:32:23.774+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-13T15:32:23.793+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T15:32:23.797+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T15:32:23.797+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-13T15:32:23.804+0000] {taskinstance.py:2330} INFO - Executing <Task(BranchPythonOperator): branch_on_drift> on 2026-01-12 00:00:00+00:00
+[2026-01-13T15:32:23.810+0000] {standard_task_runner.py:64} INFO - Started process 223 to run task
+[2026-01-13T15:32:23.812+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'branch_on_drift', 'scheduled__2026-01-12T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmpd_j3abit']
+[2026-01-13T15:32:23.814+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask branch_on_drift
+[2026-01-13T15:32:23.863+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [running]> on host 31e738dbb3c0
+[2026-01-13T15:32:23.918+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='branch_on_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-12T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-12T00:00:00+00:00'
+[2026-01-13T15:32:23.920+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-13T15:32:23.927+0000] {baseoperator.py:400} WARNING - BranchPythonOperator.execute cannot be called outside TaskInstance!
+[2026-01-13T15:32:23.935+0000] {python.py:237} INFO - Done. Returned value was: retrain_automl
+[2026-01-13T15:32:23.937+0000] {branch.py:36} INFO - Branch into retrain_automl
+[2026-01-13T15:32:23.937+0000] {skipmixin.py:178} INFO - Following branch retrain_automl
+[2026-01-13T15:32:23.951+0000] {skipmixin.py:246} INFO - Skipping tasks [('no_retrain', -1)]
+[2026-01-13T15:32:23.970+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-13T15:32:23.986+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=branch_on_drift, run_id=scheduled__2026-01-12T00:00:00+00:00, execution_date=20260112T000000, start_date=20260113T153223, end_date=20260113T153223
+[2026-01-13T15:32:24.024+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-13T15:32:24.045+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-01-13T15:32:24.048+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-01-13T16:59:27.499+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-13T16:59:27.535+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T16:59:27.543+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T16:59:27.544+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-13T16:59:27.557+0000] {taskinstance.py:2330} INFO - Executing <Task(BranchPythonOperator): branch_on_drift> on 2026-01-12 00:00:00+00:00
+[2026-01-13T16:59:27.568+0000] {standard_task_runner.py:64} INFO - Started process 215 to run task
+[2026-01-13T16:59:27.571+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'branch_on_drift', 'scheduled__2026-01-12T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmps3pkw8om']
+[2026-01-13T16:59:27.581+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask branch_on_drift
+[2026-01-13T16:59:27.678+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [running]> on host 3671bf6b8cf4
+[2026-01-13T16:59:27.806+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='branch_on_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-12T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-12T00:00:00+00:00'
+[2026-01-13T16:59:27.817+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-13T16:59:27.833+0000] {baseoperator.py:400} WARNING - BranchPythonOperator.execute cannot be called outside TaskInstance!
+[2026-01-13T16:59:27.849+0000] {python.py:237} INFO - Done. Returned value was: retrain_automl
+[2026-01-13T16:59:27.849+0000] {branch.py:36} INFO - Branch into retrain_automl
+[2026-01-13T16:59:27.850+0000] {skipmixin.py:178} INFO - Following branch retrain_automl
+[2026-01-13T16:59:27.877+0000] {skipmixin.py:246} INFO - Skipping tasks [('no_retrain', -1)]
+[2026-01-13T16:59:27.921+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-13T16:59:27.950+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=branch_on_drift, run_id=scheduled__2026-01-12T00:00:00+00:00, execution_date=20260112T000000, start_date=20260113T165927, end_date=20260113T165927
+[2026-01-13T16:59:27.988+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-13T16:59:28.022+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-01-13T16:59:28.027+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-01-13T17:15:05.626+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-13T17:15:05.646+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T17:15:05.650+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T17:15:05.650+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-13T17:15:05.657+0000] {taskinstance.py:2330} INFO - Executing <Task(BranchPythonOperator): branch_on_drift> on 2026-01-12 00:00:00+00:00
+[2026-01-13T17:15:05.663+0000] {standard_task_runner.py:64} INFO - Started process 185 to run task
+[2026-01-13T17:15:05.666+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'branch_on_drift', 'scheduled__2026-01-12T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmpvcxddfec']
+[2026-01-13T17:15:05.668+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask branch_on_drift
+[2026-01-13T17:15:05.718+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [running]> on host 0efba2720db7
+[2026-01-13T17:15:05.774+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='branch_on_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-12T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-12T00:00:00+00:00'
+[2026-01-13T17:15:05.775+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-13T17:15:05.782+0000] {baseoperator.py:400} WARNING - BranchPythonOperator.execute cannot be called outside TaskInstance!
+[2026-01-13T17:15:05.790+0000] {python.py:237} INFO - Done. Returned value was: retrain_automl
+[2026-01-13T17:15:05.790+0000] {branch.py:36} INFO - Branch into retrain_automl
+[2026-01-13T17:15:05.791+0000] {skipmixin.py:178} INFO - Following branch retrain_automl
+[2026-01-13T17:15:05.807+0000] {skipmixin.py:246} INFO - Skipping tasks [('no_retrain', -1)]
+[2026-01-13T17:15:05.825+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-13T17:15:05.842+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=branch_on_drift, run_id=scheduled__2026-01-12T00:00:00+00:00, execution_date=20260112T000000, start_date=20260113T171505, end_date=20260113T171505
+[2026-01-13T17:15:05.878+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-13T17:15:05.902+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-01-13T17:15:05.905+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-01-13T18:00:55.643+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-13T18:00:55.664+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T18:00:55.668+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [queued]>
+[2026-01-13T18:00:55.669+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-13T18:00:55.678+0000] {taskinstance.py:2330} INFO - Executing <Task(BranchPythonOperator): branch_on_drift> on 2026-01-12 00:00:00+00:00
+[2026-01-13T18:00:55.684+0000] {standard_task_runner.py:64} INFO - Started process 206 to run task
+[2026-01-13T18:00:55.687+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'branch_on_drift', 'scheduled__2026-01-12T00:00:00+00:00', '--job-id', '4', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmpudxlcey5']
+[2026-01-13T18:00:55.689+0000] {standard_task_runner.py:91} INFO - Job 4: Subtask branch_on_drift
+[2026-01-13T18:00:55.747+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.branch_on_drift scheduled__2026-01-12T00:00:00+00:00 [running]> on host 9849478463a8
+[2026-01-13T18:00:55.817+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='branch_on_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-12T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-12T00:00:00+00:00'
+[2026-01-13T18:00:55.818+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-13T18:00:55.827+0000] {baseoperator.py:400} WARNING - BranchPythonOperator.execute cannot be called outside TaskInstance!
+[2026-01-13T18:00:55.838+0000] {python.py:237} INFO - Done. Returned value was: retrain_automl
+[2026-01-13T18:00:55.840+0000] {branch.py:36} INFO - Branch into retrain_automl
+[2026-01-13T18:00:55.841+0000] {skipmixin.py:178} INFO - Following branch retrain_automl
+[2026-01-13T18:00:55.860+0000] {skipmixin.py:246} INFO - Skipping tasks [('no_retrain', -1)]
+[2026-01-13T18:00:55.881+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-13T18:00:55.901+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_retrain_automl, task_id=branch_on_drift, run_id=scheduled__2026-01-12T00:00:00+00:00, execution_date=20260112T000000, start_date=20260113T180055, end_date=20260113T180055
+[2026-01-13T18:00:55.941+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-13T18:00:55.971+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-01-13T18:00:55.973+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

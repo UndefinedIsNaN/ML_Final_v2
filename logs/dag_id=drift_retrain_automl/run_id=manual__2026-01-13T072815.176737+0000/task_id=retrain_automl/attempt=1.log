@@ -1,0 +1,84 @@
+[2026-01-13T07:28:22.668+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-13T07:28:22.735+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_retrain_automl.retrain_automl manual__2026-01-13T07:28:15.176737+00:00 [queued]>
+[2026-01-13T07:28:22.754+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_retrain_automl.retrain_automl manual__2026-01-13T07:28:15.176737+00:00 [queued]>
+[2026-01-13T07:28:22.755+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-13T07:28:22.783+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): retrain_automl> on 2026-01-13 07:28:15.176737+00:00
+[2026-01-13T07:28:22.800+0000] {standard_task_runner.py:64} INFO - Started process 304 to run task
+[2026-01-13T07:28:22.807+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_retrain_automl', 'retrain_automl', 'manual__2026-01-13T07:28:15.176737+00:00', '--job-id', '7', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_automl.py', '--cfg-path', '/tmp/tmpwy6vkedp']
+[2026-01-13T07:28:22.813+0000] {standard_task_runner.py:91} INFO - Job 7: Subtask retrain_automl
+[2026-01-13T07:28:22.960+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_retrain_automl.retrain_automl manual__2026-01-13T07:28:15.176737+00:00 [running]> on host e3bfb99e28fd
+[2026-01-13T07:28:23.162+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='drift_retrain_automl' AIRFLOW_CTX_TASK_ID='retrain_automl' AIRFLOW_CTX_EXECUTION_DATE='2026-01-13T07:28:15.176737+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-01-13T07:28:15.176737+00:00'
+[2026-01-13T07:28:23.165+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-13T07:28:30.524+0000] {logging_mixin.py:188} WARNING - 2026/01/13 07:28:30 WARNING mlflow.utils.git_utils: Failed to import Git (the Git executable is probably not on your PATH), so Git SHA is not available. Error: Failed to initialize: Bad git executable.
+The git executable must be specified in one of the following ways:
+    - be included in your $PATH
+    - be set via $GIT_PYTHON_GIT_EXECUTABLE
+    - explicitly set via git.refresh(<full-path-to-git-executable>)
+
+All git commands will error until this is rectified.
+
+This initial message can be silenced or aggravated in the future by setting the
+$GIT_PYTHON_REFRESH environment variable. Use one of the following values:
+    - quiet|q|silence|s|silent|none|n|0: for no message or exception
+    - warn|w|warning|log|l|1: for a warning message (logging level CRITICAL, displayed by default)
+    - error|e|exception|raise|r|2: for a raised exception
+
+Example:
+    export GIT_PYTHON_REFRESH=quiet
+[2026-01-13T07:28:32.896+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-13T07:28:32.897+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/drift_retrain_automl.py", line 56, in retrain_automl
+    model_info = train_and_log(train_path=train_path, current_path=curr_path)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/src/train_pycaret.py", line 21, in train_and_log
+    setup(
+  File "/home/airflow/.local/lib/python3.11/site-packages/pycaret/classification/functional.py", line 595, in setup
+    return exp.setup(
+           ^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/pycaret/classification/oop.py", line 1014, in setup
+    self._set_up_logging(
+  File "/home/airflow/.local/lib/python3.11/site-packages/pycaret/internal/pycaret_experiment/supervised_experiment.py", line 268, in _set_up_logging
+    self.logging_param.log_experiment(
+  File "/home/airflow/.local/lib/python3.11/site-packages/pycaret/loggers/dashboard_logger.py", line 229, in log_experiment
+    [
+  File "/home/airflow/.local/lib/python3.11/site-packages/pycaret/loggers/dashboard_logger.py", line 230, in <listcomp>
+    logger.log_artifact(
+  File "/home/airflow/.local/lib/python3.11/site-packages/pycaret/loggers/mlflow_logger.py", line 125, in log_artifact
+    mlflow.log_artifact(file)
+  File "/home/airflow/.local/lib/python3.11/site-packages/mlflow/tracking/fluent.py", line 1068, in log_artifact
+    MlflowClient().log_artifact(run_id, local_path, artifact_path)
+  File "/home/airflow/.local/lib/python3.11/site-packages/mlflow/tracking/client.py", line 1215, in log_artifact
+    self._tracking_client.log_artifact(run_id, local_path, artifact_path)
+  File "/home/airflow/.local/lib/python3.11/site-packages/mlflow/tracking/_tracking_service/client.py", line 557, in log_artifact
+    artifact_repo.log_artifact(local_path, artifact_path)
+  File "/home/airflow/.local/lib/python3.11/site-packages/mlflow/store/artifact/local_artifact_repo.py", line 37, in log_artifact
+    mkdir(artifact_dir)
+  File "/home/airflow/.local/lib/python3.11/site-packages/mlflow/utils/file_utils.py", line 211, in mkdir
+    raise e
+  File "/home/airflow/.local/lib/python3.11/site-packages/mlflow/utils/file_utils.py", line 208, in mkdir
+    os.makedirs(target)
+  File "<frozen os>", line 215, in makedirs
+  File "<frozen os>", line 215, in makedirs
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [Errno 13] Permission denied: '/mlflow/mlruns/1'
+[2026-01-13T07:28:32.944+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=drift_retrain_automl, task_id=retrain_automl, run_id=manual__2026-01-13T07:28:15.176737+00:00, execution_date=20260113T072815, start_date=20260113T072822, end_date=20260113T072832
+[2026-01-13T07:28:32.965+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 7 for task retrain_automl ([Errno 13] Permission denied: '/mlflow/mlruns/1'; 304)
+[2026-01-13T07:28:33.103+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-01-13T07:28:33.152+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-01-13T07:28:33.160+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
